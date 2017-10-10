@@ -1,5 +1,3 @@
-# Como desenvolver java(weblogic) no vscode 
-
 ## Plugins a serem instalados
 O plugin que da suporte a java no vscode e baseado em bibliotecas do eclipse. O auto-complete e drill-down são muito semelhantes com algumas melhorias (preview de código direto na tela, busca de arquivos mais simples e mais completa, Preview de replace em arquivos, etc)
 
